@@ -24,21 +24,24 @@ Intelligent Gym Management System
 
 ⸻
 
-03 | الخصائص والوظائف الرئيسية
 
-الخاصية (Feature)	الوصف (Description)
-Membership Assistant	معالجة استفسارات العملاء وخدمات الاشتراكات والعضويات.
-Streaming	عرض الاستجابات بشكل تدريجي وتفاعلي.
-Tool Calling	محاكاة استدعاء الأدوات والوظائف الخاصة بخدمات النادي.
-Token Usage	تحليل ومقارنة استهلاك الرموز بين هياكل API المختلفة.
-Structured Validation	التحقق من صحة البيانات وطلبات العضويات.
-Repair Loop	محاكاة اكتشاف الأخطاء وتصحيحها تلقائيًا.
-Human Review	تحديد الطلبات التي تتطلب مراجعة بشرية.
-Arabic Normalisation	معالجة النصوص العربية والاختلافات الإملائية.
-Workflow Comparison	تحليل ومقارنة كفاءة آليات سير العمل.
-Membership Policy	التحقق من أهلية الطلبات وفق قواعد العضويات المحددة.
-Interactive UI	واجهة مستخدم تفاعلية تعكس الهوية البصرية لنادي ريبال.
+## 03 | Key Features — الخصائص الرئيسية
 
+| Feature | Description |
+|---|---|
+| ![Membership](https://img.shields.io/badge/Membership-Assistant-CC5500?style=for-the-badge) | معالجة استفسارات العملاء والعضويات |
+| ![Streaming](https://img.shields.io/badge/Streaming-Response-CC5500?style=for-the-badge) | عرض الاستجابات بشكل تدريجي |
+| ![Tool](https://img.shields.io/badge/Tool-Calling-CC5500?style=for-the-badge) | محاكاة استدعاء الأدوات والوظائف |
+| ![Token](https://img.shields.io/badge/Token-Usage-CC5500?style=for-the-badge) | تحليل استهلاك الرموز |
+| ![Validation](https://img.shields.io/badge/Structured-Validation-CC5500?style=for-the-badge) | التحقق من صحة البيانات |
+| ![Repair](https://img.shields.io/badge/Repair-Loop-CC5500?style=for-the-badge) | محاكاة التصحيح التلقائي للأخطاء |
+| ![Human](https://img.shields.io/badge/Human-Review-CC5500?style=for-the-badge) | تحديد الطلبات التي تتطلب مراجعة بشرية |
+| ![Arabic](https://img.shields.io/badge/Arabic-Normalisation-CC5500?style=for-the-badge) | معالجة النصوص العربية |
+| ![Workflow](https://img.shields.io/badge/Workflow-Evaluation-CC5500?style=for-the-badge) | تحليل ومقارنة آليات سير العمل |
+| ![Policy](https://img.shields.io/badge/Membership-Policy-CC5500?style=for-the-badge) | التحقق من أهلية طلبات العضويات |
+| ![UI](https://img.shields.io/badge/Interactive-UI-CC5500?style=for-the-badge) | واجهة تفاعلية بهوية ريبال |
+
+---
 ⸻
 
 04 | التقنيات المستخدمة — Tech Stack
@@ -51,6 +54,8 @@ Interactive UI	واجهة مستخدم تفاعلية تعكس الهوية ال
 * LLM Application Engineering — تقنيات هندسة تطبيقات النماذج اللغوية الكبيرة.
 * Google Colab — بيئة التطوير والتجربة.
 * GitHub — إدارة المشروع والأكواد البرمجية.
+
+  
 
 ⸻
 
@@ -77,6 +82,14 @@ Functional Prototype | نموذج أولي وظيفي
 
 يعتمد الإصدار الحالي على بيانات تجريبية ومحاكاة للعمليات، مع إمكانية تطويره وربطه بالأنظمة وقواعد البيانات الفعلية مستقبلًا.
 
+ ⸻
+
+## Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Application-CC5500?style=for-the-badge)](https://42cf642e8e79def13c.gradio.live/)
+
+Explore the interactive REBAL AI Assistant.
+
 ⸻
 
 08 | المطور — Developer
@@ -92,5 +105,26 @@ Designed & Developed for Rebal Fitness
 ⸻
 
 Empowering Fitness Management Through Intelligent Technology.
+
+## 09 | System Architecture
+
+```mermaid
+## System Architecture
+
+```mermaid
+graph TD
+    A[User Input] --> B[Gradio Interface]
+    B --> C[Python Application]
+    C --> D[Membership Assistant]
+    C --> E[Tool Calling]
+    C --> F[Token Usage]
+    C --> G[Structured Validation]
+    G --> H[Repair Loop]
+    H --> I[Human Review]
+    D --> J[Application Output]
+    E --> J
+    F --> J
+    I --> J
+```
 
 تطوير إدارة الأندية الرياضية من خلال التقنيات الذكية.

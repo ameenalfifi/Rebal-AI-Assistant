@@ -111,8 +111,5 @@ Empowering Fitness Management Through Intelligent Technology.
 
 ![Rebal AI Assistant Architecture](architecture.jpg.jpeg)
 
-<p align="center">
-  <img src="architecture.svg" width="100%" alt="Rebal AI Assistant Architecture">
-</p>
 
 تطوير إدارة الأندية الرياضية من خلال التقنيات الذكية.

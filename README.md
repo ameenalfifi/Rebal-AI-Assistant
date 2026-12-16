@@ -109,7 +109,7 @@ Empowering Fitness Management Through Intelligent Technology.
 
 ## 09 | System Architecture
 
-![Rebal AI Assistant Architecture](architecture.jpg)
+![Rebal AI Assistant Architecture](architecture.jpg.jpeg)
 
 <p align="center">
   <img src="architecture.svg" width="100%" alt="Rebal AI Assistant Architecture">

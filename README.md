@@ -101,7 +101,7 @@ Computer Science
 LLM Application Engineering
 
 Designed & Developed for Rebal Fitness
-
+المشرفة | لطيفة العبد محسن 
 ⸻
 
 Empowering Fitness Management Through Intelligent Technology.

@@ -106,25 +106,13 @@ Designed & Developed for Rebal Fitness
 
 Empowering Fitness Management Through Intelligent Technology.
 
+
 ## 09 | System Architecture
 
-```mermaid
-## System Architecture
+![Rebal AI Assistant Architecture](architecture.jpg)
 
-```mermaid
-graph TD
-    A[User Input] --> B[Gradio Interface]
-    B --> C[Python Application]
-    C --> D[Membership Assistant]
-    C --> E[Tool Calling]
-    C --> F[Token Usage]
-    C --> G[Structured Validation]
-    G --> H[Repair Loop]
-    H --> I[Human Review]
-    D --> J[Application Output]
-    E --> J
-    F --> J
-    I --> J
-```
+<p align="center">
+  <img src="architecture.svg" width="100%" alt="Rebal AI Assistant Architecture">
+</p>
 
 تطوير إدارة الأندية الرياضية من خلال التقنيات الذكية.

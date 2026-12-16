@@ -1188,17 +1188,12 @@ with gr.Blocks() as demo:
         )
 
 # Launch
-
-demo.queue().launch(
-    share=True,
-    theme=theme,
-    css=css
-)
-
 import os
 
-demo.launch(
+demo.queue().launch(
     server_name="0.0.0.0",
     server_port=int(os.environ.get("PORT", 10000)),
-    share=False
+    share=False,
+    theme=theme,
+    css=css
 )

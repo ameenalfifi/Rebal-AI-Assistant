@@ -112,4 +112,26 @@ Empowering Fitness Management Through Intelligent Technology.
 ![Rebal AI Assistant Architecture](architecture.jpg.jpeg)
 
 
-تطوير إدارة الأندية الرياضية من خلال التقنيات الذكية.
+تطوير إدارة الأندية الرياضية من خلال التقنيات الذكية
+
+
+---
+
+<div align="center">
+
+## 🎓 Acknowledgments
+
+[![SDAIA Academy](https://img.shields.io/badge/SDAIA-ACADEMY-00897B?style=for-the-badge)](https://github.com/SDAIAAcademy/)
+
+This project was developed as part of the
+
+**Large Language Model Applications Engineering Program**
+
+at [**SDAIA Academy**](https://github.com/SDAIAAcademy/).
+
+*Special thanks to SDAIA Academy for supporting
+AI innovation and professional development.*
+
+</div>
+
+---

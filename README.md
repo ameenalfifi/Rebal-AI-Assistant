@@ -86,7 +86,7 @@ Functional Prototype | نموذج أولي وظيفي
 
 ## Live Demo
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Application-CC5500?style=for-the-badge)]([.live](https://5e3bfc09ba2b898079.gradio.live/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Application-CC5500?style=for-the-badge)](https://5e3bfc09ba2b898079.gradio.live/)
 
 Explore the interactive REBAL AI Assistant.
 
